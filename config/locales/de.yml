@@ -5,7 +5,7 @@ de:
   labels:
     enable_table_paste: "Einfügen von Tabellen aktivieren"
     enable_image_paste: "Einfügen von Bildern aktivieren"
-    enable_auto_submit: "Automatisches Absenden des Hauptticket aktivieren"
+    enable_auto_submit: Automatisches Absenden des Haupttickets aktivieren
   descriptions:
     enable_table_paste: "Wenn diese Option aktiviert ist, können Benutzer Tabellen direkt in das Notizfeld einfügen. Die Tabellendaten werden korrekt formatiert und zur Notiz hinzugefügt."
     enable_image_paste: "Wenn diese Option aktiviert ist, können Benutzer Bilder direkt in das Notizfeld einfügen, während sie vorhandene Notizen bearbeiten. Die Bilddaten werden als Anhang zum betreffenden Ticket hochgeladen."
